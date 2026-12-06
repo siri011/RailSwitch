@@ -1,0 +1,9 @@
+# Core Python dependencies for RailSwitch
+matplotlib>=3.7.0,<4.0.0
+Pillow>=10.0.0,<11.0.0
+
+# Optional: Enhanced logging and environment management
+python-dotenv>=1.0.0,<2.0.0
+
+# Note: No external ML dependencies needed
+# Models are accessed via API (GROQ and Gemini)

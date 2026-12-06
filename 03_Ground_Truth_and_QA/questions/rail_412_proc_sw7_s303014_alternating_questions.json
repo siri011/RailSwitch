@@ -1,0 +1,306 @@
+[
+    {
+        "question_id": "Q1",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "switch_state",
+        "question": "What is the current state of switch SW1? Answer with 'straight' or 'diverted'.",
+        "answer": "straight",
+        "answer_format": "string"
+    },
+    {
+        "question_id": "Q2",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "active_track",
+        "question": "Which outgoing track ID is currently active at switch SW1?",
+        "answer": "T2",
+        "answer_format": "track_id"
+    },
+    {
+        "question_id": "Q3",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "switch_state",
+        "question": "What is the current state of switch SW2? Answer with 'straight' or 'diverted'.",
+        "answer": "diverted",
+        "answer_format": "string"
+    },
+    {
+        "question_id": "Q4",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "active_track",
+        "question": "Which outgoing track ID is currently active at switch SW2?",
+        "answer": "T5",
+        "answer_format": "track_id"
+    },
+    {
+        "question_id": "Q5",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "switch_state",
+        "question": "What is the current state of switch SW3? Answer with 'straight' or 'diverted'.",
+        "answer": "straight",
+        "answer_format": "string"
+    },
+    {
+        "question_id": "Q6",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "active_track",
+        "question": "Which outgoing track ID is currently active at switch SW3?",
+        "answer": "T6",
+        "answer_format": "track_id"
+    },
+    {
+        "question_id": "Q7",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "switch_state",
+        "question": "What is the current state of switch SW4? Answer with 'straight' or 'diverted'.",
+        "answer": "diverted",
+        "answer_format": "string"
+    },
+    {
+        "question_id": "Q8",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "active_track",
+        "question": "Which outgoing track ID is currently active at switch SW4?",
+        "answer": "T9",
+        "answer_format": "track_id"
+    },
+    {
+        "question_id": "Q9",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "switch_state",
+        "question": "What is the current state of switch SW5? Answer with 'straight' or 'diverted'.",
+        "answer": "straight",
+        "answer_format": "string"
+    },
+    {
+        "question_id": "Q10",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "active_track",
+        "question": "Which outgoing track ID is currently active at switch SW5?",
+        "answer": "T10",
+        "answer_format": "track_id"
+    },
+    {
+        "question_id": "Q11",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "switch_state",
+        "question": "What is the current state of switch SW6? Answer with 'straight' or 'diverted'.",
+        "answer": "diverted",
+        "answer_format": "string"
+    },
+    {
+        "question_id": "Q12",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "active_track",
+        "question": "Which outgoing track ID is currently active at switch SW6?",
+        "answer": "T13",
+        "answer_format": "track_id"
+    },
+    {
+        "question_id": "Q13",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "switch_state",
+        "question": "What is the current state of switch SW7? Answer with 'straight' or 'diverted'.",
+        "answer": "straight",
+        "answer_format": "string"
+    },
+    {
+        "question_id": "Q14",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "active_track",
+        "question": "Which outgoing track ID is currently active at switch SW7?",
+        "answer": "T14",
+        "answer_format": "track_id"
+    },
+    {
+        "question_id": "Q15",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S1 to D1? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q16",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S1 to D2? Answer true or false.",
+        "answer": true,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q17",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "route_reasoning",
+        "question": "List the exact sequence of track IDs (comma-separated, e.g. T1,T2) a train takes from S1 to D2.",
+        "answer": "T1,T2,T5",
+        "answer_format": "track_sequence"
+    },
+    {
+        "question_id": "Q18",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S1 to D3? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q19",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S1 to D4? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q20",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S1 to D5? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q21",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S1 to D6? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q22",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S1 to D7? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q23",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S1 to S2? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q24",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S2 to S1? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q25",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S2 to D1? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q26",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S2 to D2? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q27",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S2 to D3? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q28",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S2 to D4? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q29",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S2 to D5? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q30",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S2 to D6? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q31",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "connectivity",
+        "question": "Under the current switch configuration, can a train travel from S2 to D7? Answer true or false.",
+        "answer": false,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q32",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "fault_detection",
+        "question": "Which track ID has a physical break/discontinuity fault preventing train passage?",
+        "answer": "T6",
+        "answer_format": "track_id"
+    },
+    {
+        "question_id": "Q33",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "counterfactual",
+        "question": "If switch SW1 were changed to 'diverted', could a train travel from S1 to D1? Answer true or false.",
+        "answer": true,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q34",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "counterfactual",
+        "question": "If switch SW2 were changed to 'straight', could a train travel from S1 to SW3? Answer true or false.",
+        "answer": true,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q35",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "counterfactual",
+        "question": "If switch SW3 were changed to 'diverted', could a train travel from SW2 to D3? Answer true or false.",
+        "answer": true,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q36",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "counterfactual",
+        "question": "If switch SW5 were changed to 'diverted', could a train travel from SW4 to D5? Answer true or false.",
+        "answer": true,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q37",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "counterfactual",
+        "question": "If switch SW6 were changed to 'straight', could a train travel from SW4 to SW7? Answer true or false.",
+        "answer": true,
+        "answer_format": "boolean"
+    },
+    {
+        "question_id": "Q38",
+        "topology_id": "rail_412_proc_sw7_s303014_alternating",
+        "type": "counterfactual",
+        "question": "If switch SW7 were changed to 'diverted', could a train travel from SW6 to D7? Answer true or false.",
+        "answer": true,
+        "answer_format": "boolean"
+    }
+]

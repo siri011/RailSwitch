@@ -1,0 +1,82 @@
+{
+  "topology_id": "rail_102_2sw_parallel_branches_alternating",
+  "nodes": [
+    {
+      "id": "S1",
+      "type": "station"
+    },
+    {
+      "id": "SW1",
+      "type": "switch"
+    },
+    {
+      "id": "SW2",
+      "type": "switch"
+    },
+    {
+      "id": "D1",
+      "type": "endpoint"
+    },
+    {
+      "id": "D2",
+      "type": "endpoint"
+    },
+    {
+      "id": "D3",
+      "type": "endpoint"
+    },
+    {
+      "id": "D4",
+      "type": "endpoint"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "T1",
+      "from": "S1",
+      "to": "SW1"
+    },
+    {
+      "id": "T2",
+      "from": "S1",
+      "to": "SW2"
+    },
+    {
+      "id": "T3",
+      "from": "SW1",
+      "to": "D1"
+    },
+    {
+      "id": "T4",
+      "from": "SW1",
+      "to": "D2"
+    },
+    {
+      "id": "T5",
+      "from": "SW2",
+      "to": "D3"
+    },
+    {
+      "id": "T6",
+      "from": "SW2",
+      "to": "D4"
+    }
+  ],
+  "switches": [
+    {
+      "id": "SW1",
+      "state": "straight",
+      "incoming_track": "T1",
+      "straight_track": "T3",
+      "diverted_track": "T4"
+    },
+    {
+      "id": "SW2",
+      "state": "diverted",
+      "incoming_track": "T2",
+      "straight_track": "T5",
+      "diverted_track": "T6"
+    }
+  ],
+  "crossings": []
+}

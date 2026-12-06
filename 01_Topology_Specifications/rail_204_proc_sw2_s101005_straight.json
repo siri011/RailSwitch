@@ -1,0 +1,75 @@
+{
+  "topology_id": "rail_204_proc_sw2_s101005_straight",
+  "nodes": [
+    {
+      "id": "S1",
+      "type": "station"
+    },
+    {
+      "id": "SW1",
+      "type": "switch"
+    },
+    {
+      "id": "SW2",
+      "type": "switch"
+    },
+    {
+      "id": "D1",
+      "type": "endpoint"
+    },
+    {
+      "id": "D2",
+      "type": "endpoint"
+    },
+    {
+      "id": "S2",
+      "type": "station"
+    }
+  ],
+  "tracks": [
+    {
+      "id": "T1",
+      "from": "S1",
+      "to": "SW1"
+    },
+    {
+      "id": "T2",
+      "from": "SW1",
+      "to": "SW2"
+    },
+    {
+      "id": "T3",
+      "from": "SW1",
+      "to": "D1",
+      "is_faulty": true
+    },
+    {
+      "id": "T4",
+      "from": "SW2",
+      "to": "S2"
+    },
+    {
+      "id": "T5",
+      "from": "SW2",
+      "to": "D2"
+    }
+  ],
+  "switches": [
+    {
+      "id": "SW1",
+      "state": "straight",
+      "incoming_track": "T1",
+      "straight_track": "T2",
+      "diverted_track": "T3"
+    },
+    {
+      "id": "SW2",
+      "state": "straight",
+      "incoming_track": "T2",
+      "straight_track": "T4",
+      "diverted_track": "T5"
+    }
+  ],
+  "difficulty": "normal",
+  "crossings": []
+}

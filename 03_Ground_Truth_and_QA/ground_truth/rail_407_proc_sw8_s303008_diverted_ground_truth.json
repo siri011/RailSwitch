@@ -1,0 +1,2015 @@
+{
+    "topology_id": "rail_407_proc_sw8_s303008_diverted",
+    "nodes": [
+        {
+            "id": "S1",
+            "type": "station"
+        },
+        {
+            "id": "SW1",
+            "type": "switch"
+        },
+        {
+            "id": "SW2",
+            "type": "switch"
+        },
+        {
+            "id": "SW3",
+            "type": "switch"
+        },
+        {
+            "id": "SW4",
+            "type": "switch"
+        },
+        {
+            "id": "SW5",
+            "type": "switch"
+        },
+        {
+            "id": "SW6",
+            "type": "switch"
+        },
+        {
+            "id": "SW7",
+            "type": "switch"
+        },
+        {
+            "id": "SW8",
+            "type": "switch"
+        },
+        {
+            "id": "D1",
+            "type": "endpoint"
+        },
+        {
+            "id": "D2",
+            "type": "endpoint"
+        },
+        {
+            "id": "D3",
+            "type": "endpoint"
+        },
+        {
+            "id": "D4",
+            "type": "endpoint"
+        },
+        {
+            "id": "D5",
+            "type": "endpoint"
+        },
+        {
+            "id": "D6",
+            "type": "endpoint"
+        },
+        {
+            "id": "D7",
+            "type": "endpoint"
+        },
+        {
+            "id": "D8",
+            "type": "endpoint"
+        },
+        {
+            "id": "S2",
+            "type": "station"
+        }
+    ],
+    "tracks": [
+        {
+            "id": "T1",
+            "from": "S1",
+            "to": "SW1"
+        },
+        {
+            "id": "T2",
+            "from": "SW1",
+            "to": "SW2"
+        },
+        {
+            "id": "T3",
+            "from": "SW1",
+            "to": "D1"
+        },
+        {
+            "id": "T4",
+            "from": "SW2",
+            "to": "SW3"
+        },
+        {
+            "id": "T5",
+            "from": "SW2",
+            "to": "D2"
+        },
+        {
+            "id": "T6",
+            "from": "SW3",
+            "to": "SW4"
+        },
+        {
+            "id": "T7",
+            "from": "SW3",
+            "to": "D3"
+        },
+        {
+            "id": "T8",
+            "from": "SW4",
+            "to": "SW5"
+        },
+        {
+            "id": "T9",
+            "from": "SW4",
+            "to": "D4"
+        },
+        {
+            "id": "T10",
+            "from": "SW5",
+            "to": "SW6"
+        },
+        {
+            "id": "T11",
+            "from": "SW5",
+            "to": "D5"
+        },
+        {
+            "id": "T12",
+            "from": "SW6",
+            "to": "SW7"
+        },
+        {
+            "id": "T13",
+            "from": "SW6",
+            "to": "D6"
+        },
+        {
+            "id": "T14",
+            "from": "SW7",
+            "to": "SW8"
+        },
+        {
+            "id": "T15",
+            "from": "SW7",
+            "to": "D7"
+        },
+        {
+            "id": "T16",
+            "from": "SW8",
+            "to": "S2"
+        },
+        {
+            "id": "T17",
+            "from": "SW8",
+            "to": "D8"
+        }
+    ],
+    "switch_answers": {
+        "SW1": {
+            "state": "diverted",
+            "incoming_track": "T1",
+            "active_track": "T3",
+            "inactive_track": "T2"
+        },
+        "SW2": {
+            "state": "diverted",
+            "incoming_track": "T2",
+            "active_track": "T5",
+            "inactive_track": "T4"
+        },
+        "SW3": {
+            "state": "diverted",
+            "incoming_track": "T4",
+            "active_track": "T7",
+            "inactive_track": "T6"
+        },
+        "SW4": {
+            "state": "diverted",
+            "incoming_track": "T6",
+            "active_track": "T9",
+            "inactive_track": "T8"
+        },
+        "SW5": {
+            "state": "diverted",
+            "incoming_track": "T8",
+            "active_track": "T11",
+            "inactive_track": "T10"
+        },
+        "SW6": {
+            "state": "diverted",
+            "incoming_track": "T10",
+            "active_track": "T13",
+            "inactive_track": "T12"
+        },
+        "SW7": {
+            "state": "diverted",
+            "incoming_track": "T12",
+            "active_track": "T15",
+            "inactive_track": "T14"
+        },
+        "SW8": {
+            "state": "diverted",
+            "incoming_track": "T14",
+            "active_track": "T17",
+            "inactive_track": "T16"
+        }
+    },
+    "faulty_tracks": [],
+    "crossings": [],
+    "connectivity": {
+        "S1->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T1"
+            ]
+        },
+        "S1->SW2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->SW3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->SW4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->SW5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->SW6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->SW7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->D1": {
+            "reachable": true,
+            "route_tracks": [
+                "T1",
+                "T3"
+            ]
+        },
+        "S1->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S1->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T1"
+            ]
+        },
+        "SW1->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T2"
+            ]
+        },
+        "SW1->SW3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->SW4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->SW5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->SW6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->SW7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->D1": {
+            "reachable": true,
+            "route_tracks": [
+                "T3"
+            ]
+        },
+        "SW1->D2": {
+            "reachable": true,
+            "route_tracks": [
+                "T2",
+                "T5"
+            ]
+        },
+        "SW1->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW1->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW2->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T2",
+                "T1"
+            ]
+        },
+        "SW2->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T2"
+            ]
+        },
+        "SW2->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T4"
+            ]
+        },
+        "SW2->SW4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW2->SW5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW2->SW6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW2->SW7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW2->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW2->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW2->D2": {
+            "reachable": true,
+            "route_tracks": [
+                "T5"
+            ]
+        },
+        "SW2->D3": {
+            "reachable": true,
+            "route_tracks": [
+                "T4",
+                "T7"
+            ]
+        },
+        "SW2->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW2->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW2->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW2->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW2->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW2->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW3->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "SW3->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T4",
+                "T2"
+            ]
+        },
+        "SW3->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T4"
+            ]
+        },
+        "SW3->SW4": {
+            "reachable": true,
+            "route_tracks": [
+                "T6"
+            ]
+        },
+        "SW3->SW5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW3->SW6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW3->SW7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW3->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW3->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW3->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW3->D3": {
+            "reachable": true,
+            "route_tracks": [
+                "T7"
+            ]
+        },
+        "SW3->D4": {
+            "reachable": true,
+            "route_tracks": [
+                "T6",
+                "T9"
+            ]
+        },
+        "SW3->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW3->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW3->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW3->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW3->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW4->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T6",
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "SW4->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T6",
+                "T4",
+                "T2"
+            ]
+        },
+        "SW4->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T6",
+                "T4"
+            ]
+        },
+        "SW4->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T6"
+            ]
+        },
+        "SW4->SW5": {
+            "reachable": true,
+            "route_tracks": [
+                "T8"
+            ]
+        },
+        "SW4->SW6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW4->SW7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW4->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW4->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW4->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW4->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW4->D4": {
+            "reachable": true,
+            "route_tracks": [
+                "T9"
+            ]
+        },
+        "SW4->D5": {
+            "reachable": true,
+            "route_tracks": [
+                "T8",
+                "T11"
+            ]
+        },
+        "SW4->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW4->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW4->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW4->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW5->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T8",
+                "T6",
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "SW5->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T8",
+                "T6",
+                "T4",
+                "T2"
+            ]
+        },
+        "SW5->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T8",
+                "T6",
+                "T4"
+            ]
+        },
+        "SW5->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T8",
+                "T6"
+            ]
+        },
+        "SW5->SW4": {
+            "reachable": true,
+            "route_tracks": [
+                "T8"
+            ]
+        },
+        "SW5->SW6": {
+            "reachable": true,
+            "route_tracks": [
+                "T10"
+            ]
+        },
+        "SW5->SW7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW5->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW5->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW5->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW5->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW5->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW5->D5": {
+            "reachable": true,
+            "route_tracks": [
+                "T11"
+            ]
+        },
+        "SW5->D6": {
+            "reachable": true,
+            "route_tracks": [
+                "T10",
+                "T13"
+            ]
+        },
+        "SW5->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW5->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW5->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW6->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "SW6->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2"
+            ]
+        },
+        "SW6->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T10",
+                "T8",
+                "T6",
+                "T4"
+            ]
+        },
+        "SW6->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T10",
+                "T8",
+                "T6"
+            ]
+        },
+        "SW6->SW4": {
+            "reachable": true,
+            "route_tracks": [
+                "T10",
+                "T8"
+            ]
+        },
+        "SW6->SW5": {
+            "reachable": true,
+            "route_tracks": [
+                "T10"
+            ]
+        },
+        "SW6->SW7": {
+            "reachable": true,
+            "route_tracks": [
+                "T12"
+            ]
+        },
+        "SW6->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW6->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW6->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW6->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW6->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW6->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW6->D6": {
+            "reachable": true,
+            "route_tracks": [
+                "T13"
+            ]
+        },
+        "SW6->D7": {
+            "reachable": true,
+            "route_tracks": [
+                "T12",
+                "T15"
+            ]
+        },
+        "SW6->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW6->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW7->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "SW7->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2"
+            ]
+        },
+        "SW7->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4"
+            ]
+        },
+        "SW7->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T12",
+                "T10",
+                "T8",
+                "T6"
+            ]
+        },
+        "SW7->SW4": {
+            "reachable": true,
+            "route_tracks": [
+                "T12",
+                "T10",
+                "T8"
+            ]
+        },
+        "SW7->SW5": {
+            "reachable": true,
+            "route_tracks": [
+                "T12",
+                "T10"
+            ]
+        },
+        "SW7->SW6": {
+            "reachable": true,
+            "route_tracks": [
+                "T12"
+            ]
+        },
+        "SW7->SW8": {
+            "reachable": true,
+            "route_tracks": [
+                "T14"
+            ]
+        },
+        "SW7->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW7->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW7->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW7->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW7->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW7->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW7->D7": {
+            "reachable": true,
+            "route_tracks": [
+                "T15"
+            ]
+        },
+        "SW7->D8": {
+            "reachable": true,
+            "route_tracks": [
+                "T14",
+                "T17"
+            ]
+        },
+        "SW7->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW8->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T14",
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "SW8->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T14",
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2"
+            ]
+        },
+        "SW8->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T14",
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4"
+            ]
+        },
+        "SW8->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T14",
+                "T12",
+                "T10",
+                "T8",
+                "T6"
+            ]
+        },
+        "SW8->SW4": {
+            "reachable": true,
+            "route_tracks": [
+                "T14",
+                "T12",
+                "T10",
+                "T8"
+            ]
+        },
+        "SW8->SW5": {
+            "reachable": true,
+            "route_tracks": [
+                "T14",
+                "T12",
+                "T10"
+            ]
+        },
+        "SW8->SW6": {
+            "reachable": true,
+            "route_tracks": [
+                "T14",
+                "T12"
+            ]
+        },
+        "SW8->SW7": {
+            "reachable": true,
+            "route_tracks": [
+                "T14"
+            ]
+        },
+        "SW8->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW8->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW8->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW8->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW8->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW8->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW8->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "SW8->D8": {
+            "reachable": true,
+            "route_tracks": [
+                "T17"
+            ]
+        },
+        "SW8->S2": {
+            "reachable": true,
+            "route_tracks": [
+                "T16"
+            ]
+        },
+        "D1->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T3",
+                "T1"
+            ]
+        },
+        "D1->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T3"
+            ]
+        },
+        "D1->SW2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->SW3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->SW4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->SW5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->SW6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->SW7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D1->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T5",
+                "T2",
+                "T1"
+            ]
+        },
+        "D2->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T5",
+                "T2"
+            ]
+        },
+        "D2->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T5"
+            ]
+        },
+        "D2->SW3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->SW4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->SW5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->SW6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->SW7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D2->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T7",
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "D3->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T7",
+                "T4",
+                "T2"
+            ]
+        },
+        "D3->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T7",
+                "T4"
+            ]
+        },
+        "D3->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T7"
+            ]
+        },
+        "D3->SW4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->SW5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->SW6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->SW7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D3->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D4->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T9",
+                "T6",
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "D4->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T9",
+                "T6",
+                "T4",
+                "T2"
+            ]
+        },
+        "D4->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T9",
+                "T6",
+                "T4"
+            ]
+        },
+        "D4->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T9",
+                "T6"
+            ]
+        },
+        "D4->SW4": {
+            "reachable": true,
+            "route_tracks": [
+                "T9"
+            ]
+        },
+        "D4->SW5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D4->SW6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D4->SW7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D4->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D4->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D4->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D4->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D4->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D4->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D4->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D4->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D4->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D5->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T11",
+                "T8",
+                "T6",
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "D5->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T11",
+                "T8",
+                "T6",
+                "T4",
+                "T2"
+            ]
+        },
+        "D5->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T11",
+                "T8",
+                "T6",
+                "T4"
+            ]
+        },
+        "D5->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T11",
+                "T8",
+                "T6"
+            ]
+        },
+        "D5->SW4": {
+            "reachable": true,
+            "route_tracks": [
+                "T11",
+                "T8"
+            ]
+        },
+        "D5->SW5": {
+            "reachable": true,
+            "route_tracks": [
+                "T11"
+            ]
+        },
+        "D5->SW6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D5->SW7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D5->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D5->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D5->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D5->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D5->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D5->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D5->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D5->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D5->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D6->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T13",
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "D6->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T13",
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2"
+            ]
+        },
+        "D6->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T13",
+                "T10",
+                "T8",
+                "T6",
+                "T4"
+            ]
+        },
+        "D6->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T13",
+                "T10",
+                "T8",
+                "T6"
+            ]
+        },
+        "D6->SW4": {
+            "reachable": true,
+            "route_tracks": [
+                "T13",
+                "T10",
+                "T8"
+            ]
+        },
+        "D6->SW5": {
+            "reachable": true,
+            "route_tracks": [
+                "T13",
+                "T10"
+            ]
+        },
+        "D6->SW6": {
+            "reachable": true,
+            "route_tracks": [
+                "T13"
+            ]
+        },
+        "D6->SW7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D6->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D6->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D6->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D6->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D6->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D6->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D6->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D6->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D6->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D7->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T15",
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "D7->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T15",
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2"
+            ]
+        },
+        "D7->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T15",
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4"
+            ]
+        },
+        "D7->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T15",
+                "T12",
+                "T10",
+                "T8",
+                "T6"
+            ]
+        },
+        "D7->SW4": {
+            "reachable": true,
+            "route_tracks": [
+                "T15",
+                "T12",
+                "T10",
+                "T8"
+            ]
+        },
+        "D7->SW5": {
+            "reachable": true,
+            "route_tracks": [
+                "T15",
+                "T12",
+                "T10"
+            ]
+        },
+        "D7->SW6": {
+            "reachable": true,
+            "route_tracks": [
+                "T15",
+                "T12"
+            ]
+        },
+        "D7->SW7": {
+            "reachable": true,
+            "route_tracks": [
+                "T15"
+            ]
+        },
+        "D7->SW8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D7->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D7->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D7->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D7->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D7->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D7->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D7->D8": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D7->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D8->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T17",
+                "T14",
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "D8->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T17",
+                "T14",
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2"
+            ]
+        },
+        "D8->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T17",
+                "T14",
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4"
+            ]
+        },
+        "D8->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T17",
+                "T14",
+                "T12",
+                "T10",
+                "T8",
+                "T6"
+            ]
+        },
+        "D8->SW4": {
+            "reachable": true,
+            "route_tracks": [
+                "T17",
+                "T14",
+                "T12",
+                "T10",
+                "T8"
+            ]
+        },
+        "D8->SW5": {
+            "reachable": true,
+            "route_tracks": [
+                "T17",
+                "T14",
+                "T12",
+                "T10"
+            ]
+        },
+        "D8->SW6": {
+            "reachable": true,
+            "route_tracks": [
+                "T17",
+                "T14",
+                "T12"
+            ]
+        },
+        "D8->SW7": {
+            "reachable": true,
+            "route_tracks": [
+                "T17",
+                "T14"
+            ]
+        },
+        "D8->SW8": {
+            "reachable": true,
+            "route_tracks": [
+                "T17"
+            ]
+        },
+        "D8->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D8->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D8->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D8->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D8->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D8->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D8->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "D8->S2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S2->S1": {
+            "reachable": true,
+            "route_tracks": [
+                "T16",
+                "T14",
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2",
+                "T1"
+            ]
+        },
+        "S2->SW1": {
+            "reachable": true,
+            "route_tracks": [
+                "T16",
+                "T14",
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4",
+                "T2"
+            ]
+        },
+        "S2->SW2": {
+            "reachable": true,
+            "route_tracks": [
+                "T16",
+                "T14",
+                "T12",
+                "T10",
+                "T8",
+                "T6",
+                "T4"
+            ]
+        },
+        "S2->SW3": {
+            "reachable": true,
+            "route_tracks": [
+                "T16",
+                "T14",
+                "T12",
+                "T10",
+                "T8",
+                "T6"
+            ]
+        },
+        "S2->SW4": {
+            "reachable": true,
+            "route_tracks": [
+                "T16",
+                "T14",
+                "T12",
+                "T10",
+                "T8"
+            ]
+        },
+        "S2->SW5": {
+            "reachable": true,
+            "route_tracks": [
+                "T16",
+                "T14",
+                "T12",
+                "T10"
+            ]
+        },
+        "S2->SW6": {
+            "reachable": true,
+            "route_tracks": [
+                "T16",
+                "T14",
+                "T12"
+            ]
+        },
+        "S2->SW7": {
+            "reachable": true,
+            "route_tracks": [
+                "T16",
+                "T14"
+            ]
+        },
+        "S2->SW8": {
+            "reachable": true,
+            "route_tracks": [
+                "T16"
+            ]
+        },
+        "S2->D1": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S2->D2": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S2->D3": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S2->D4": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S2->D5": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S2->D6": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S2->D7": {
+            "reachable": false,
+            "route_tracks": []
+        },
+        "S2->D8": {
+            "reachable": false,
+            "route_tracks": []
+        }
+    },
+    "counterfactuals": [
+        {
+            "switch_id": "SW1",
+            "from_state": "diverted",
+            "to_state": "straight",
+            "newly_reachable": [
+                "S1->SW2",
+                "S1->D2"
+            ],
+            "newly_blocked": [
+                "S1->D1"
+            ]
+        },
+        {
+            "switch_id": "SW2",
+            "from_state": "diverted",
+            "to_state": "straight",
+            "newly_reachable": [
+                "SW1->SW3",
+                "SW1->D3"
+            ],
+            "newly_blocked": [
+                "SW1->D2"
+            ]
+        },
+        {
+            "switch_id": "SW3",
+            "from_state": "diverted",
+            "to_state": "straight",
+            "newly_reachable": [
+                "SW2->SW4",
+                "SW2->D4"
+            ],
+            "newly_blocked": [
+                "SW2->D3"
+            ]
+        },
+        {
+            "switch_id": "SW4",
+            "from_state": "diverted",
+            "to_state": "straight",
+            "newly_reachable": [
+                "SW3->SW5",
+                "SW3->D5"
+            ],
+            "newly_blocked": [
+                "SW3->D4"
+            ]
+        },
+        {
+            "switch_id": "SW5",
+            "from_state": "diverted",
+            "to_state": "straight",
+            "newly_reachable": [
+                "SW4->SW6",
+                "SW4->D6"
+            ],
+            "newly_blocked": [
+                "SW4->D5"
+            ]
+        },
+        {
+            "switch_id": "SW6",
+            "from_state": "diverted",
+            "to_state": "straight",
+            "newly_reachable": [
+                "SW5->SW7",
+                "SW5->D7"
+            ],
+            "newly_blocked": [
+                "SW5->D6"
+            ]
+        },
+        {
+            "switch_id": "SW7",
+            "from_state": "diverted",
+            "to_state": "straight",
+            "newly_reachable": [
+                "SW6->SW8",
+                "SW6->D8"
+            ],
+            "newly_blocked": [
+                "SW6->D7"
+            ]
+        },
+        {
+            "switch_id": "SW8",
+            "from_state": "diverted",
+            "to_state": "straight",
+            "newly_reachable": [
+                "SW7->S2"
+            ],
+            "newly_blocked": [
+                "SW7->D8"
+            ]
+        }
+    ]
+}
